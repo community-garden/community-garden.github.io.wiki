@@ -2,7 +2,7 @@
 
 ## Wie es sich anfühlt, Meinungen in Zahlen zu verwandeln
 
-Wie schon im [letzten Kapitel](https://community-garden.github.io/blog/post/1654014330/) beschrieben, hatten wir ungefähr 20 geniale Ideen, die alle irgendwie die Bedürfnisse und Probleme unserer Nutzer aufgriffen. Priorisieirung dringend benötigt!
+Wie schon im [letzten Kapitel](https://community-garden.github.io/blog/post/882086936/) beschrieben, hatten wir ungefähr 20 geniale Ideen, die alle irgendwie die Bedürfnisse und Probleme unserer Nutzer aufgriffen. Priorisieirung dringend benötigt!
 Beim ersten Mal haben wir uns persönlich getroffen. Für das erste Meeting haben wir uns für zunächst die Hälfte der Ideen vorgenommen. So lief es ab:
 
 1. Wir haben ein gemeinsames Verständnis der Methode hergestellt, indem wir sie kurz vorgestellt und offene Fragen diskutiert haben.
