@@ -29,3 +29,15 @@ As we looked at those information, future users began to form in our minds and w
 
 
 With the user data already gathered and the personas put in place, possible features began to pop up in our minds. Also earlier ideas seemed to be verified somehow. Putting all of our ideas in prototypes seemed just not managable with the existing (wo)manpower. But still, we were not able to agree on one, two or three main ideas giving us a straight guidance on creating a prototype. Using the RICE-Score now delivered us some ordinal support on our synthesis. 
+
+This is Franziska, our super engaged family manager.
+
+![Persona Franziska](https://github.com/community-garden/community-garden.github.io/wiki/images/Franziska__die_initiative_Familienmanagerin___EN_2x.png)
+
+This is Jonas, our sustainability-driven university student.
+
+![Persona Jonas](https://github.com/community-garden/community-garden.github.io/wiki/images/Jonas__der_nachhaltige_Student___EN_2x.png)
+
+This is Günther, our passionate senior gardener.
+
+![Persona Günther](https://github.com/community-garden/community-garden.github.io/wiki/images/Guenther__der_engagierte_Rentner___EN_2x.png)

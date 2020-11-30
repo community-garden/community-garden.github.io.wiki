@@ -29,6 +29,8 @@ Nun war die Excel-Tabelle bereit für den letzten Schliff und spuckte uns bereit
 
 Hier sind sie also, unser vier vielversprechendsten Features, die wir mit der RICE-Methode identifizieren konnten.
 
+![Top Features](https://github.com/community-garden/community-garden.github.io/wiki/images/TopFeatures_EN___1_2x.png)
+
 ### 1. Der Gießplan
 
 Ein digitaler, interaktiver Gießplan regelt die faire und flexible Verteilung der Gießeinsätze viel besser als ein Excel-Sheet.

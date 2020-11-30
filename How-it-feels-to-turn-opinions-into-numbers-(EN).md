@@ -30,6 +30,8 @@ After some juggling with the rating data, we finally had our feature ideas prior
 
 So here they are, our four most promising features identified by using the RICE method.
 
+![Top Features](https://github.com/community-garden/community-garden.github.io/wiki/images/TopFeatures_EN___1_2x.png)
+
 ### 1. The Watering Plan
 
 A digital, interactive watering plan helps gardeners to faily and fexibly distribute their commitment in watering. Works much better than a spreadsheet.

@@ -32,3 +32,18 @@ Beim Betrachten der Umfrageergebnisse wurde das Bild von zukünftigen Nutzern un
 
 
 Mit den Nutzerinformationen und unseren drei Personas entstand nun ein Plan nach dem anderen - und tatsächlich schien auch die ein oder andere Ursprungsidee bestätigt. Nun standen wir vor dem nächsten Problem: Diese vielen Ideen können wir unmöglich alle mit den uns zur Verfügung stehenden Ressourcen in einen Prototypen verpacken. Der RICE-Score half uns dabei, eine Rangliste zu bilden und uns auf einige wenige der vielversprechendsten Ideen zu einigen. Sie bilden für uns von nun an eine klare Vision in der Kreation des Prototypen.
+
+
+Das ist Franziska, unsere initiative Familienmanagerin.
+
+![Persona Franziska](https://github.com/community-garden/community-garden.github.io/wiki/images/Franziska__die_initiative_Familienmanagerin_2x.png)
+
+Das ist Jonas, unser nachhaltigkeits-getriebener Student.
+
+![Persona Jonas](https://github.com/community-garden/community-garden.github.io/wiki/images/Jonas__der_nachhaltige_Student_2x.png)
+
+Das ist Günther, unser passionierter Garten-Senior.
+
+![Persona Günther](https://github.com/community-garden/community-garden.github.io/wiki/images/Guenther__der_engagierte_Rentner_2x.png)
+
+
