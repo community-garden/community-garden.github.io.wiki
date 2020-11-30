@@ -1,8 +1,6 @@
-[german version](...)
-
 ## How it feels to turn opinions into numbers 
 
-As described in the [last chapter](https://community-garden.github.io/blog/post/1654014330/), we were facing around 20 great ideas, all of them kinda tackling our users needs and pains. Priorization strongly recommended here!
+As described in the [last chapter](/blog/post/-245978162), we were facing around 20 great ideas, all of them kinda tackling our users needs and pains. Priorization strongly recommended here!
 Firstly, we met in person. We decided to evaluate half of the ideas in a first meeting. This is how it went:
 
 1. We created a shared understanding of the method by presenting it briefly and discussing open questions.

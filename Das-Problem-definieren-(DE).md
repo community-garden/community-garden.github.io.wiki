@@ -14,7 +14,7 @@ Dinge wollen organisiert werden, Aufgaben erledigt. Kommunikation findet statt -
 
 Und so haben wir fünf Leute zu unserer Mission gefunden: Wir wollen für die Menschen im Garten ein durchdachtes Tool entwickeln, das es einfacher macht, sich in der Gruppe zu organisieren, Wissen auszutauschen, Termine zu managen usw. Vielleicht auch, sich mit anderen Initiativen in Verbindung zu setzen oder vielleicht auch ein völlig neues Gartenprojekt zu starten.
 
-## Frag doch mal die Gemeinschaftsgärtner*innen
+## Frag doch mal die Gemeinschaftsgärtner\*innen
 
 Wie wir bereits verraten haben, identifizieren wir uns fast vollständig mit den Menschen, die später von unserem Prototypen profitieren sollen. Es liegt also auf der Hand, dass wir bereits mit einigen eigenen Ideen gestartet sind. Diese würden wenigstens eine Hand voll Gärtner*innen sehr glücklich machen, wie z. B. ein digitaler Gießplan, eine optimierte Termin- und Aufgabenverwaltung oder eine interaktive Karte. Es wäre auch schön Sensordaten, die uns über den Zustand des Gartens und der Gewächshäuser informieren, zu haben.
 
