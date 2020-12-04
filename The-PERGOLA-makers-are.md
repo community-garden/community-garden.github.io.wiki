@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://avataaars.io/?avatarStyle=Circle&topType=WinterHat2&accessoriesType=Wayfarers&hatColor=White&facialHairType=Blank&clotheType=BlazerShirt&eyeType=Dizzy&eyebrowType=UnibrowNatural&mouthType=Grimace&skinColor=Pale%27">
 </p>
-DE: Sebastian, 
+DE: Sebastian, .... Bild ist ein Platzhalter ....
  <br><br>
 EN: Sebastian,
  <br><br>
@@ -17,7 +17,7 @@ EN: Stephanie, UX designer and nature lover, actually doesn't like gardening tha
  <br><br>
  <br><br>
 <p align="center">
-  <img src="">
+  <img src="https://user-images.githubusercontent.com/611165/100930917-0ec95800-34ea-11eb-8c11-e3ac2b7cad76.png">
 </p>
 DE: Philipp, Software-Entwickler, bringt nach Feierabend gerne Dreck aus dem Garten nach Hause, seltener auch Blumen und Gemüse. Will gemeinsam gegen Trockenheit ankämpfen und PERGOLA mit allerlei nützlichen Funktionen bewachsen lassen. Mag außerdem Vögel.
  <br><br>
@@ -26,7 +26,7 @@ EN: Philipp, software developer, likes to bring home dirt from the community gar
  <br><br>
  <br><br>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/72280627/100687961-9182d380-3381-11eb-9a06-bb1c544d008a.png">
+  <img src="https://user-images.githubusercontent.com/72280627/101163154-94a4ea80-3633-11eb-8d5d-18125cb5fcac.png">
 </p>
 DE: Claudia, Lebenskünstlerin, die viel studiert hat, nun aber lieber selbst das Werkzeug in die Hand nimmt. Stiftet andere Menschen gern zu Großprojekten - so wie PERGOLA - an und liebt es die Gartenernte in Gemeinschaft zuzubereiten und zu essen.
  <br><br>
