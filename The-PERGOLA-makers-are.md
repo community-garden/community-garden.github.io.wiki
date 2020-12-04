@@ -5,7 +5,14 @@ DE: Sebastian,
 EN: Sebastian,
 
 
-
+<p align="center">
+  <b>Some Links:</b><br>
+  <a href="#">Link 1</a> |
+  <a href="#">Link 2</a> |
+  <a href="#">Link 3</a>
+  <br><br>
+  <img src="https://user-images.githubusercontent.com/73436109/100521894-f209e900-31a6-11eb-9ed8-9111ec188dc0.png">
+</p>
 
 ![](https://user-images.githubusercontent.com/73436109/100521894-f209e900-31a6-11eb-9ed8-9111ec188dc0.png)
 
