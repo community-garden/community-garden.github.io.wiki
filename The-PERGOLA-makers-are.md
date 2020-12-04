@@ -4,13 +4,14 @@ DE: Sebastian,
 
 EN: Sebastian,
 
-![](https://user-images.githubusercontent.com/72280627/101160479-658c7a00-362f-11eb-84c2-42c0aa0a0f8c.jpg)
+
+
 
 ![](https://user-images.githubusercontent.com/73436109/100521894-f209e900-31a6-11eb-9ed8-9111ec188dc0.png)
 
-DE: Stephanie, UX-Designerin und Naturliebhaberin, die zwar mit Gärtnern selbst gar nicht so viel anfangen kann, aber es liebt, Probleme anderer zu lösen. Möchte helfen, PERGOLA zu etwas zu machen, was die Gärtner*innen wirklich brauchen.
+<center> DE: Stephanie, UX-Designerin und Naturliebhaberin, die zwar mit Gärtnern selbst gar nicht so viel anfangen kann, aber es liebt, Probleme anderer zu lösen. Möchte helfen, PERGOLA zu etwas zu machen, was die Gärtner*innen wirklich brauchen.
 
-EN: Stephanie, UX designer and nature lover, actually doesn't like gardening that much, but loves to solve other people's problems. Wants to help PERGOLA becoming an application that community gardeners really need.
+EN: Stephanie, UX designer and nature lover, actually doesn't like gardening that much, but loves to solve other people's problems. Wants to help PERGOLA becoming an application that community gardeners really need. </center>
 
 
 
