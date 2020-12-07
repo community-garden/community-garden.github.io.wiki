@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="https://avataaars.io/?avatarStyle=Circle&topType=WinterHat2&accessoriesType=Wayfarers&hatColor=White&facialHairType=Blank&clotheType=BlazerShirt&eyeType=Dizzy&eyebrowType=UnibrowNatural&mouthType=Grimace&skinColor=Pale%27">
+  <img src="https://camo.githubusercontent.com/78773e0a357060e1dfbcc47b2ae0d58bb1ca3b3aadb8b0b99635bc86a3963a22/68747470733a2f2f6176617461616172732e696f2f3f6176617461725374796c653d436972636c6526746f70547970653d486174266163636573736f72696573547970653d507265736372697074696f6e30322666616369616c48616972547970653d42656172644c696768742666616369616c48616972436f6c6f723d426c61636b26636c6f746865547970653d5368697274564e65636b26636c6f746865436f6c6f723d52656426657965547970653d57696e6b2665796562726f77547970653d466c61744e61747572616c266d6f757468547970653d536d696c6526736b696e436f6c6f723d42726f776e">
 </p>
-DE: Sebastian, .... Bild ist ein Platzhalter ....
+DE: Sebastian, leidenschaftlicher Open-Source Entwickler. Wühlt nicht nur gern im Code anderer Leute sonder auch in der Erde und das am liebsten mit anderen Gärtner*innen gemeinsam. Programmieren ist für ihn wie das Spielen mit Bausteinen, da er bei der Entwicklung neuer Projekte gerne mit neuen Technologien und Bibliotheken experimentiert.
  <br><br>
 EN: Sebastian,
  <br><br>
@@ -35,7 +35,7 @@ EN: Claudia, life artist, who has studied a lot, but now prefers to take the too
  <br><br>
  <br><br>
 <p align="center">
-  <img src="https://avataaars.io/?avatarStyle=Circle&topType=LongHairDreads&accessoriesType=Prescription02&hairColor=BrownDark&facialHairType=BeardMagestic&facialHairColor=BrownDark&clotheType=BlazerShirt&eyeType=Wink&eyebrowType=Default&mouthType=Default&skinColor=Light">
+  <img src="https://user-images.githubusercontent.com/72280627/101164462-56a8c600-3635-11eb-9325-7abf1d3b8ab9.png">
 </p>
 DE: Jo, 
  <br><br>
