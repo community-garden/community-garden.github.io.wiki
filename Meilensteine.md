@@ -16,7 +16,7 @@ und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
 
 Unsere erste App-Version wollen wir Anfang Januar 2021 mit folgenden Funktionsumfang veröffentlichen: 
 
-Version 1: App-Gerüst, Login, Gießplan, 
+## Version 1: App-Gerüst, Login, Gießplan, 
 
 ## Planung September 2020 bis November 20210
 
