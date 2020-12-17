@@ -9,7 +9,7 @@ Folgende Meilensteine haben wir schon erreicht:
 und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
 - Modul 3: Workshops und Termine verwalten
 - Modul 4: Ernte
-- Dokumentation von Quellcode und Nutzerhandbuch
+- Dokumentation von Quellcode und Nutzerführung
 - Testphase
 - Abschlussbericht
 
