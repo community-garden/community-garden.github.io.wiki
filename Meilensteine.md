@@ -1,14 +1,25 @@
-Unsere Projektlaufzeit haben wir mit Hilfe eines [Gantt-Diagramm](https://github.com/community-garden/community-garden.github.io/wiki/images/projektplan_v2_ab_nov_2020.jpg)/ Balkendiagramm vorab zeitlich und inhaltlich strukturiert. Es hilft uns jetzt immer wieder zu prüfen, ob wir noch gut im Rennen sind. Aber es sind auch Anpassungen nötig, die sich z.B. auf Grund von User-Feedback ergeben haben.
-Folgende Meilensteine haben wir schon erreicht:
-- Analyse: Beschreibung folgt
-- UX-Testing:  Beschreibung folgt
-- Modul 1 - Gießplan (UX+Code): Beschreibung folgt
-- Modul 2 - Was geht? (nur UX): Beschreibung folgt
+Unsere Projektlaufzeit haben wir mit Hilfe eines [Gantt-Diagramm/ Balkendiagramm](https://github.com/community-garden/community-garden.github.io/wiki/images/projektplan_v2_ab_nov_2020.jpg) vorab zeitlich und inhaltlich strukturiert. Es hilft uns jetzt immer wieder zu prüfen, ob wir noch gut im Rennen sind. Aber es sind auch Anpassungen nötig, die sich z.B. auf Grund von User-Feedback ergeben haben.
+
+
+
+![](https://user-images.githubusercontent.com/72280627/102597251-a8178180-411a-11eb-958d-b10ce2b3e5f1.jpg)
+
+
+
+
+Folgende Meilensteine erreichen wir bis Jahresende:
+
+- Analyse: Für die Analyse-Phase haben wir uns viel Zeit gelassen, um den ersten Entwurf aus dem Antrag so genau wir möglich weiterzuzeichnen.
+Für den Inhalt unserer App haben wir zuerst unsere Köpfe rauchen lassen, haben dann Gärtner aus anderen Gärten befragt und schließlich eine Liste von Modulen geschrieben. Gleichzeitig wurden die technischen Grundlagen geschaffen, indem ein UI-Framework erarbeitet und der Technologie Stack erprobt wurde. Wir haben dafür nach links und rechts geschaut und aus Erfahrung geschöpft.
+- UX-Testing:  Nutzermeinungen und -bedürfnisse werden bei uns von Anfang an groß geschrieben! Inzwischen haben wir eine "Testgemeinde" gegründet, die unsere Module ausgiebig im UX testet noch bevor sie programmiert werden.
+- Modul Gießplan (UX+Code): Unser Gießplan umfasst das Management der freiwilligen Gießer. Vorab werden Verfügbarkeiten eingetragen um dann zum Stichtag den endgültigen Dienst berechnen zu lassen. Per Erinnerungs-Funktion sollen die Gärtner dann zur rechten Zeit in den Garten geschickt werden. Wer sich in die App einloggt, kann sogar sehen, mit wem er sich den Gießdienst teilt. Auch spontane Übernahmen von Gießaufgaben bleiben möglich.
+
+- Modul Was geht? (nur UX): Beschreibung folgt
 
 
 und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
-- Modul 3: Workshops und Termine verwalten
-- Modul 4: Ernte
+- Modul Workshops und Termine verwalten
+- Modul Ernte
 - Dokumentation von Quellcode und Nutzerführung
 - Testphase
 - Abschlussbericht
@@ -18,10 +29,3 @@ Unsere erste App-Version wollen wir Anfang Januar 2021 mit folgenden Funktionsum
 
 ## Version 1: App-Gerüst, Login, Gießplan, 
 
-## Planung September 2020 bis November 20210
-
-![Gantt Chart Pergola bis November](https://raw.githubusercontent.com/wiki/community-garden/community-garden.github.io/images/projektplan_v2_bis_nov_2020.jpg)
-
-## Planung November 2020 bis Februar 2021
-
-![Gantt Chart Pergola ab November](https://raw.githubusercontent.com/wiki/community-garden/community-garden.github.io/images/projektplan_v2_ab_nov_2020.jpg)
