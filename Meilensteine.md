@@ -1,3 +1,5 @@
+(english version below)
+
 Unsere Projektlaufzeit haben wir mit Hilfe eines [Gantt-Diagramm/ Balkendiagramm](https://github.com/community-garden/community-garden.github.io/wiki/images/projektplan_v2_ab_nov_2020.jpg) vorab zeitlich und inhaltlich strukturiert. Es hilft uns jetzt immer wieder zu prüfen, ob wir noch gut im Rennen sind. Aber es sind auch Anpassungen nötig, die sich z.B. auf Grund von User-Feedback ergeben haben.
 
 
@@ -23,15 +25,14 @@ und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
 
 - Modul Workshops und Termine verwalten: Unser Garten ist Gastgeber für Vereine und Organisationen. Es gibt dadurch eine Workshop-Reihe, die sich an Gärtner richtet. Aber auch geschlossene Veranstaltungen, die nicht von den Gärtner gestört werden sollten, finden statt. Die Gartengemeinschaft trifft sich auch z.T. unregelmäßig zum Gärtnern, für Arbeitseinsätze und zum Feiern. All das wird in diesem Modul zusammen gefasst.
 
-- Modul Erntereif: 
-
+- Modul Erntereif: Hier sollen Infos zur Ernte übermittelt werden: Was gibt es gerade zu ernten? Was wird erst demnächst ernetreif? Was ist zwar reif, soll aber nicht geerntet werden? Wo wird Saatgt gezüchtet? Was ist im Übermaß vorhanden? Wie kann man es verwerten?
 
 - Dokumentation von Quellcode und Nutzerführung
 - Testphase
 - Abschlussbericht
 
 
-Unsere erste App-Version wollen wir Anfang Januar 2021 mit folgenden Funktionsumfang veröffentlichen: 
+## Logbuch
 
-## Version 1: App-Gerüst, Login, Gießplan, 
+Version 1: App-Gerüst, Login, Gießplan: erscheint Anfang Januar 2020 
 
