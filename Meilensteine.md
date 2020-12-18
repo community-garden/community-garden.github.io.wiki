@@ -11,15 +11,21 @@ Folgende Meilensteine erreichen wir bis Jahresende:
 
 - Analyse: Für die Analyse-Phase haben wir uns viel Zeit gelassen, um den ersten Entwurf aus dem Antrag so genau wir möglich weiterzuzeichnen.
 Für den Inhalt unserer App haben wir zuerst unsere Köpfe rauchen lassen, haben dann Gärtner aus anderen Gärten befragt und schließlich eine Liste von Modulen geschrieben. Gleichzeitig wurden die technischen Grundlagen geschaffen, indem ein UI-Framework erarbeitet und der Technologie Stack erprobt wurde. Wir haben dafür nach links und rechts geschaut und aus Erfahrung geschöpft.
+
 - UX-Testing:  Nutzermeinungen und -bedürfnisse werden bei uns von Anfang an groß geschrieben! Inzwischen haben wir eine "Testgemeinde" gegründet, die unsere Module ausgiebig im UX testet noch bevor sie programmiert werden.
+
 - Modul Gießplan (UX+Code): Unser Gießplan umfasst das Management der freiwilligen Gießer. Vorab werden Verfügbarkeiten eingetragen um dann zum Stichtag den endgültigen Dienst berechnen zu lassen. Per Erinnerungs-Funktion sollen die Gärtner dann zur rechten Zeit in den Garten geschickt werden. Wer sich in die App einloggt, kann sogar sehen, mit wem er sich den Gießdienst teilt. Auch spontane Übernahmen von Gießaufgaben bleiben möglich.
 
-- Modul Was geht? (nur UX): Beschreibung folgt
+- Modul Was geht? (nur UX): Dieses Modul soll den Gärtner je nach seinen Vorlieben darüber informieren, was gerade im Garten passiert und welche Vorhaben anstehen.
 
 
 und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
-- Modul Workshops und Termine verwalten
-- Modul Ernte
+
+- Modul Workshops und Termine verwalten: Unser Garten ist Gastgeber für Vereine und Organisationen. Es gibt dadurch eine Workshop-Reihe, die sich an Gärtner richtet. Aber auch geschlossene Veranstaltungen, die nicht von den Gärtner gestört werden sollten, finden statt. Die Gartengemeinschaft trifft sich auch z.T. unregelmäßig zum Gärtnern, für Arbeitseinsätze und zum Feiern. All das wird in diesem Modul zusammen gefasst.
+
+- Modul Erntereif: 
+
+
 - Dokumentation von Quellcode und Nutzerführung
 - Testphase
 - Abschlussbericht
