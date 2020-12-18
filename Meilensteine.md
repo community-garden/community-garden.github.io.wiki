@@ -34,5 +34,5 @@ und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
 
 ## Logbuch
 
-Version 1: App-Gerüst, Login, Gießplan: erscheint Anfang Januar 2020 
+Version 1: App-Gerüst, Login, Gießplan: erscheint Anfang Januar 2021 
 
