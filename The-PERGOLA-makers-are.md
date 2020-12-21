@@ -37,8 +37,8 @@ EN: Claudia, life artist, who has studied a lot, but now prefers to take the too
 <p align="center">
   <img src="https://user-images.githubusercontent.com/72280627/101164462-56a8c600-3635-11eb-9325-7abf1d3b8ab9.png">
 </p>
-DE: Jo, 
+DE: Joe, Entwicker und Enthusiast von Free and Open Source Software. Hackt meist im Keller des lokalen CCC, bei schönem Wetter auch mal im Internationalen Garten.
  <br><br>
-EN: Jo, 
+EN: Joe, developer, free and open-source software enthusiast. Most of the time hacking at the local hackerspace, in case of nice weather sometimes at the International Garden.
 
 
