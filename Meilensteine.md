@@ -1,3 +1,5 @@
+Meilensteine
+
 (english version below)
 
 Unsere Projektlaufzeit haben wir mit Hilfe eines [Gantt-Diagramm/ Balkendiagramm](https://user-images.githubusercontent.com/72280627/102685377-736dfd80-41e0-11eb-871d-6fcb15532428.png) vorab zeitlich und inhaltlich strukturiert. Es hilft uns jetzt immer wieder zu prüfen, ob wir noch gut im Rennen sind. Aber es sind auch Anpassungen nötig, die sich z.B. auf Grund von User-Feedback ergeben haben.
@@ -37,3 +39,4 @@ und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
 Version 1: App-Gerüst, Login, Gießplan: erscheint Anfang Januar 2021 
 https://live.pergola.gra.one/
 
+Milestones
