@@ -22,4 +22,4 @@ So ist unsere App aufgebaut. Sie ist als open-source-Projekt entwickelt und setz
 
 > Die _Pergola_ ist ein beschatteter Gang und gliedert die Fläche  
 
-So wollen wir unsere App bereitstellen: Geschützt, sicher und relaxt. Nur so viel Beschallung, auch gut für die Gärtner*innen ist.
+So wollen wir unsere App bereitstellen: Geschützt, sicher und relaxt. Nur so viel Beschallung, wie auch gut für die Gärtner*innen ist.
