@@ -2,7 +2,7 @@
 
 Von Beginn an war uns klar: wir brauchen möglichst schnell einen App-Namen, der sich einprägt. Auf Englisch sollte er auch funktionieren, und ein Bild vor Augen entstehen lassen. Natürlich etwas mit Pflanzen, Umwelt, Gemeinschaft...
 
-Eines Tages kam die Erleuchtung in Form einer Grippe daher. Ein Mitstreiter lag flach, konnte nur ein wenig am Handy tippen und brauchte viel Schlaf. War´s im Traum oder doch bei klarem Verstand? Er machte sich im Delirium auf Namenssuche und konnte uns nach Genesung eine kleine Auswahl präsentieren. Unser aller Favorit war schnell geboren: die Pergola. Kennt ihr nicht? Die Pergola steht für einiges, was uns auch bei unserer Anwendung wichtig ist!
+Eines Tages kam die Erleuchtung in Form einer Grippe daher. Der arme Philipp lag flach, konnte nur ein wenig am Handy tippen und brauchte viel Schlaf. War´s im Traum oder doch bei klarem Verstand? Er machte sich im Delirium auf Namenssuche und konnte uns nach Genesung eine kleine Auswahl präsentieren. Unser aller Favorit war schnell geboren: die Pergola. Kennt ihr nicht? Die Pergola steht für einiges, was uns auch bei unserer Anwendung wichtig ist!
 
 
 > Die _Pergola_ ist ein Rankgerüst, Anlehnkonstruktion oder auch Spalier
@@ -22,4 +22,4 @@ So ist unsere App aufgebaut. Sie ist als open-source-Projekt entwickelt und setz
 
 > Die _Pergola_ ist ein beschatteter Gang und gliedert die Fläche  
 
-So nutzen wir unsere App. Geschützt und relaxt, nur so viel Infos, wie der Gärtner möchte.
+So wollen wir unsere App bereitstellen: Geschützt, sicher und relaxt. Nur so viel Beschallung, auch gut für die Gärtner*innen ist.
