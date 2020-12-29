@@ -1,6 +1,6 @@
 ## Milestones
 
-(german version below)
+[german version below](#german)
 
 For structuring time and tasks for our project runtime, we used a [gantt chart](https://user-images.githubusercontent.com/72280627/102685377-736dfd80-41e0-11eb-871d-6fcb15532428.png). It helps us to check if we are in time with the progress we make, but sometimes, also a fixed project plan needs to be adjusted. This happened to us for example as a consequence to some user feedback we collected.
 
@@ -18,12 +18,22 @@ For structuring time and tasks for our project runtime, we used a [gantt chart](
 
 * Gardentime: A community garden is often a host for external organizations and associations. Also, of course, the gardeners themselves are meeting from time to time for gardening together, getting some work done or hang out together. This always leads to open as well as closed events that should be communicated properly to not interrupting each other. All of this is put togehter in the gardentime feature.
 
-* Harvest Me! 
+* Harvest Me! This feature is planned to be used for submitting information around harvesting. What can be harvested right now or is going to be ready to crop in a short time? What might be ripe but is not to be picked by any hungry gardener? Where are seeds cultivated? Which plants totally went out of control and produced so much food that we just need to spread the message? 
+
+* documentation of code and UX, if not already done
+
+* testing, testing, testing
+
+* writing the final report
+
+### Log book
+version 1: app-framework, login, watering plan - released in the beginning of january 2021 [probably here](https://live.pergola.gra.one/)
 
 
-## Meilensteine
+***
 
-(english version below)
+
+## <a name="german"></a>Meilensteine
 
 Unsere Projektlaufzeit haben wir mit Hilfe eines [Gantt-Diagramm/ Balkendiagramm](https://user-images.githubusercontent.com/72280627/102685377-736dfd80-41e0-11eb-871d-6fcb15532428.png) vorab zeitlich und inhaltlich strukturiert. Es hilft uns jetzt immer wieder zu prüfen, ob wir noch gut im Rennen sind. Aber es sind auch Anpassungen nötig, die sich z.B. auf Grund von User-Feedback ergeben haben.
 
@@ -34,10 +44,10 @@ Unsere Projektlaufzeit haben wir mit Hilfe eines [Gantt-Diagramm/ Balkendiagramm
 
 
 
-Folgende Meilensteine erreichen wir bis Jahresende:
+### Folgende Meilensteine erreichen wir bis Jahresende:
 
 - Analyse: Für die Analyse-Phase haben wir uns viel Zeit gelassen, um den ersten Entwurf aus dem Antrag so genau wir möglich weiterzuzeichnen.
-Für den Inhalt unserer App haben wir zuerst unsere Köpfe rauchen lassen, haben dann Gärtner aus anderen Gärten befragt und schließlich eine Liste von Modulen geschrieben. Gleichzeitig wurden die technischen Grundlagen geschaffen, indem ein UI-Framework erarbeitet und der Technologie Stack erprobt wurde. Wir haben dafür nach links und rechts geschaut und aus Erfahrung geschöpft.
+Für den Inhalt unserer App haben wir zuerst unsere Köpfe rauchen lassen, haben dann Gärtner aus anderen Gärten befragt und schließlich eine Liste von Modulen geschrieben. Mehr dazu zu lesen gibt es [hier](https://community-garden.github.io/blog/post/1458380018/) und [hier](https://community-garden.github.io/blog/post/2084842409/). Gleichzeitig wurden die technischen Grundlagen geschaffen, indem ein UI-Framework gewählt und der Technologie Stack erprobt wurde. Wir haben dafür nach links und rechts geschaut und aus Erfahrung geschöpft.
 
 - UX-Testing:  Nutzermeinungen und -bedürfnisse werden bei uns von Anfang an groß geschrieben! Inzwischen haben wir eine "Testgemeinde" gegründet, die unsere Module ausgiebig im UX testet noch bevor sie programmiert werden.
 
@@ -46,7 +56,7 @@ Für den Inhalt unserer App haben wir zuerst unsere Köpfe rauchen lassen, haben
 - Modul Was geht? (nur UX): Dieses Modul soll den Gärtner je nach seinen Vorlieben darüber informieren, was gerade im Garten passiert und welche Vorhaben anstehen.
 
 
-und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
+### Und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
 
 - Modul Workshops und Termine verwalten: Unser Garten ist Gastgeber für Vereine und Organisationen. Es gibt dadurch eine Workshop-Reihe, die sich an Gärtner richtet. Aber auch geschlossene Veranstaltungen, die nicht von den Gärtner gestört werden sollten, finden statt. Die Gartengemeinschaft trifft sich auch z.T. unregelmäßig zum Gärtnern, für Arbeitseinsätze und zum Feiern. All das wird in diesem Modul zusammen gefasst.
 
@@ -60,6 +70,4 @@ und diese Meilensteine haben wir uns noch bis Ende der Laufzeit vorgenommen:
 ### Logbuch
 
 Version 1: App-Gerüst, Login, Gießplan: erscheint Anfang Januar 2021 
-https://live.pergola.gra.one/
-
-
+[wahrscheinlich hier](https://live.pergola.gra.one/)
