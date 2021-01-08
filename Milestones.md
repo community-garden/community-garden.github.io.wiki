@@ -6,7 +6,7 @@ For structuring time and tasks for our project runtime, we used a [gantt chart](
 
 ![gantt chart](https://user-images.githubusercontent.com/73436109/103310225-638fbe00-4a17-11eb-9cd9-37e9571b9d51.jpeg)
 
-### The following milestones are about to reached by us until the end of 2020:
+### The following milestones are about to be reached by us until the end of 2020:
 
 * Analysis: We intentionally spent a lot of time in analyzing and doing some research, to continue as precisely as possible on the original draft in the application. For creating an idea of possible features of our application, we firstly exerted our heads, secondly asked the users about it, and finally wrote a list. Read more about this [here](https://community-garden.github.io/blog/post/-245978162/) or [here](https://community-garden.github.io/blog/post/250251158/). Meanwhile, a technical base was developed by choosing an UI-framework as well as testing our technology stack. We used all or our experience and also some learnings on the way.
 
