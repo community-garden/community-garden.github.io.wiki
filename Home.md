@@ -21,8 +21,8 @@ backend.
 
 
 
-<a name="german"></a>
-# Unsere Mission
+
+# Unsere Mission <a name="german"></a>
 
 Die 8. Runde des Prototype Fund hat 2020 eine paar Leute zusammen gebracht, die sich für die Entwicklung eines Tools zum Managen und Organisieren eines Gemeinschaftsgartens engagieren. Wir sind eine Gruppe von Menschen, die schon in städtischen Gartenprojekten involviert sind und wollen unser Wissen über die Herausforderungen bei der Aufrechterhaltung einer offenen Gemeinschaft von Freiwilligen und leidenschaftlichen Gärtnern nutzen, um einen wunderschönen Ort zu schaffen.
 
