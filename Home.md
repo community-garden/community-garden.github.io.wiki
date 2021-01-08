@@ -1,4 +1,4 @@
-(EN)
+[german version below](#german)
 
 # Our mission
 
@@ -28,6 +28,7 @@ Die 8. Runde des Prototype Fund hat 2020 eine paar Leute zusammen gebracht, die 
 
 Unsere Mission ist es, solchen Gruppen und Genossenschaften die Selbstorganisation zu erleichtern, sich mit anderen Initiativen zu verbinden oder vielleicht auch von Grund auf ein neues Projekt mit einem ausgeklügelten Werkzeug an der Seite zu starten, um eigene Visionen zu erfüllen.
 
+<a name="german"></a>
 # Pergola
 
 Unsere Hauptanwendung heißt _Pergola_. Das ist eine hybride App, die auf diversen Plattformen genutzt werden kann und ein einfaches Backend hat.
