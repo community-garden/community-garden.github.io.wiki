@@ -20,15 +20,15 @@ backend.
 - but still optional interoperability with existing ones
 
 
-(DE)
 
+<a name="german"></a>
 # Unsere Mission
 
 Die 8. Runde des Prototype Fund hat 2020 eine paar Leute zusammen gebracht, die sich für die Entwicklung eines Tools zum Managen und Organisieren eines Gemeinschaftsgartens engagieren. Wir sind eine Gruppe von Menschen, die schon in städtischen Gartenprojekten involviert sind und wollen unser Wissen über die Herausforderungen bei der Aufrechterhaltung einer offenen Gemeinschaft von Freiwilligen und leidenschaftlichen Gärtnern nutzen, um einen wunderschönen Ort zu schaffen.
 
 Unsere Mission ist es, solchen Gruppen und Genossenschaften die Selbstorganisation zu erleichtern, sich mit anderen Initiativen zu verbinden oder vielleicht auch von Grund auf ein neues Projekt mit einem ausgeklügelten Werkzeug an der Seite zu starten, um eigene Visionen zu erfüllen.
 
-<a name="german"></a>
+
 # Pergola
 
 Unsere Hauptanwendung heißt _Pergola_. Das ist eine hybride App, die auf diversen Plattformen genutzt werden kann und ein einfaches Backend hat.
