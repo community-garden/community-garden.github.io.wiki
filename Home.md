@@ -1,4 +1,4 @@
-(EN)
+[german version below](#german)
 
 # Our mission
 
@@ -20,22 +20,24 @@ backend.
 - but still optional interoperability with existing ones
 
 
-(DE)
 
-# Unsere Mission
+<a name="german"></a>
 
-Die 8. Runde des Prototype Fund hat 2020 eine paar Leute zusammen gebracht, die sich für die Entwicklung eines Tools zum Managen und Organisieren eines Gemeinschaftsgartens engagieren. Wir sind eine Gruppe von Menschen, die schon in städtischen Gartenprojekten involviert sind und wollen unser Wissen Über die Herausforderungen bei der Aufrechterhaltung einer offenen Gemeinschaft von Freiwilligen und leidenschaftlichen Gärtnern nutzen, um einen wunderschönen Ort zu schaffen.
+# Unsere Mission 
+
+Die 8. Runde des Prototype Fund hat 2020 eine paar Leute zusammen gebracht, die sich für die Entwicklung eines Tools zum Managen und Organisieren eines Gemeinschaftsgartens engagieren. Wir sind eine Gruppe von Menschen, die schon in städtischen Gartenprojekten involviert sind und wollen unser Wissen über die Herausforderungen bei der Aufrechterhaltung einer offenen Gemeinschaft von Freiwilligen und leidenschaftlichen Gärtnern nutzen, um einen wunderschönen Ort zu schaffen.
 
 Unsere Mission ist es, solchen Gruppen und Genossenschaften die Selbstorganisation zu erleichtern, sich mit anderen Initiativen zu verbinden oder vielleicht auch von Grund auf ein neues Projekt mit einem ausgeklügelten Werkzeug an der Seite zu starten, um eigene Visionen zu erfüllen.
 
+
 # Pergola
 
-Unsere Hauptanwendung heißt _Pergola_. Das ist eine hybride App, die auf diversen Platformen genutzt werden kann und ein einfaches Backend hat.
+Unsere Hauptanwendung heißt _Pergola_. Das ist eine hybride App, die auf diversen Plattformen genutzt werden kann und ein einfaches Backend hat.
 
 # einige unserer Vorsätze
 
 - open source, open data
-- Datentrasnparanz
+- Datentransparenz
 - Möglichkeit selbst zu hosten + SaaS
-- keine Abhängigkeit von kommerzeillen Tools und Services
+- keine Abhängigkeit von kommerziellen Tools und Services
 - aber optional der Austausch mit solchen, sofern sie schon genutzt werden

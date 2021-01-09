@@ -6,7 +6,7 @@ For structuring time and tasks for our project runtime, we used a [gantt chart](
 
 ![gantt chart](https://user-images.githubusercontent.com/73436109/103310225-638fbe00-4a17-11eb-9cd9-37e9571b9d51.jpeg)
 
-### The following milestones are about to reached by us until the end of 2020:
+### The following milestones are about to be reached by us until the end of 2020:
 
 * Analysis: We intentionally spent a lot of time in analyzing and doing some research, to continue as precisely as possible on the original draft in the application. For creating an idea of possible features of our application, we firstly exerted our heads, secondly asked the users about it, and finally wrote a list. Read more about this [here](https://community-garden.github.io/blog/post/-245978162/) or [here](https://community-garden.github.io/blog/post/250251158/). Meanwhile, a technical base was developed by choosing an UI-framework as well as testing our technology stack. We used all or our experience and also some learnings on the way.
 
@@ -33,9 +33,9 @@ version 1: app-framework, login, watering plan - released in the beginning of ja
 
 
 ***
+<a name="german"></a>
 
-
-# <a name="german"></a>Meilensteine
+# Meilensteine 
 
 Unsere Projektlaufzeit haben wir mit Hilfe eines [Gantt-Diagramm/ Balkendiagramm](https://user-images.githubusercontent.com/72280627/102685377-736dfd80-41e0-11eb-871d-6fcb15532428.png) vorab zeitlich und inhaltlich strukturiert. Es hilft uns jetzt immer wieder zu prüfen, ob wir noch gut im Rennen sind. Aber es sind auch Anpassungen nötig, die sich z.B. auf Grund von User-Feedback ergeben haben.
 
