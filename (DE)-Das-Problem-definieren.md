@@ -1,4 +1,6 @@
-## Geschichten aus dem Gemeinschaftsgarten
+## Das Problem definieren
+
+### Geschichten aus dem Gemeinschaftsgarten
 
 
 Seien wir mal ehrlich: Sogar alleine Gärtnern ist nicht unbedingt eine einfache Angelegenheit. Man braucht einiges an Wissen, Erfahrung und Ausdauer, damit das Ganze auch gelingt. Nun stellt euch eine ganze Horde an Menschen vor, die alle ihr bestes geben wollen, um eine grüne, fruchtbare und friedliche Insel mitten in der Stadtwüste zu errichten. Ganz genau - sowas wird dann schnell mal zum Großprojekt.

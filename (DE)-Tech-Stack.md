@@ -1,32 +1,5 @@
-Frameworks & Technologien für die Gemeinschftsgartenapp
-====
+## Frameworks & Technologien
 
-
-Frage an die ganze Gruppe wie wir die Wichtungen machen.
-
-Von 1 bis 5
-
-
-
-| Kriterium | Bewertung       | Anmerkung |
-| -------- | ---------------- | -------- |
-| Einstiegsfreundlichkeit     | 5   | |
-| Dokumentation des Framework | 3   | |
-| Skalierbarkeit              | 1   | |
-| Resposiveness               | 3\* | |
-| Platformkompatibilität      | 5   | |
-| Reactiveness                | 5   | |
-| Offline-Nutzbarkeit         | 4   | |
-| Kollaborationsfähigkeit\*   | 4   | |
-| Auth, Nutzerverwaltung vorhanden | 3\* | |
-| Wartbarkeit                 | 4   | |
-| formale Verifizierung       | 0   | |
-| Komponierbarkeit            | 5   | |
-
-
-\* CLient Synchronisation
-\* kann auch als Library eingebunden werden
-\* mobile first
 
 Platform
 --
