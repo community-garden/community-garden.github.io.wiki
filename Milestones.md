@@ -1,7 +1,5 @@
 # Milestones
 
-[german version below](#german)
-
 For structuring time and tasks for our project runtime, we used a [gantt chart](https://user-images.githubusercontent.com/72280627/102685377-736dfd80-41e0-11eb-871d-6fcb15532428.png). It helps us to check if we are in time with the progress we make, but sometimes, also a fixed project plan needs to be adjusted. This happened to us for example as a consequence to some user feedback we collected.
 
 ![gantt chart](https://user-images.githubusercontent.com/73436109/103310225-638fbe00-4a17-11eb-9cd9-37e9571b9d51.jpeg)
@@ -32,8 +30,7 @@ For structuring time and tasks for our project runtime, we used a [gantt chart](
 version 1: app-framework, login, watering plan - released in the beginning of january 2021 [probably here](https://live.pergola.gra.one/)
 
 
-***
-<a name="german"></a>
+
 
 # Meilensteine 
 
