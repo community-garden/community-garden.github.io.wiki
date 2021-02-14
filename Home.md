@@ -7,7 +7,7 @@ Our mission is to make it easier for those groups and cooperatives to organize t
 # Pergola
 
 Our main application is called _Pergola_. A hybrid app, which can be build for various platforms and has a lightweight
-backend.
+backend. See our [demo](https://live.pergola.gra.one/) and give us some [feedback](https://stephho.typeform.com/to/eTiWosV0) on it! We'd love to hear what you think 🤩 
 
 # Some of our guidelines
 
@@ -16,7 +16,6 @@ backend.
 - self hosting capability + SaaS
 - no dependency on commercial tools or services
 - but still optional interoperability with existing ones
-
 
 
 
@@ -29,7 +28,7 @@ Unsere Mission ist es, solchen Gruppen und Genossenschaften die Selbstorganisati
 
 # Pergola
 
-Unsere Hauptanwendung heißt _Pergola_. Das ist eine hybride App, die auf diversen Plattformen genutzt werden kann und ein einfaches Backend hat.
+Unsere Hauptanwendung heißt _Pergola_. Das ist eine hybride App, die auf diversen Plattformen genutzt werden kann und ein einfaches Backend hat. Schau dir unsere [Demo](https://live.pergola.gra.one/) an und gib dein [Feedback](https://stephho.typeform.com/to/eTiWosV0) ab! Wir würden uns über deine Gedanken dazu sehr freuen! 🤩 
 
 # einige unserer Vorsätze
 
