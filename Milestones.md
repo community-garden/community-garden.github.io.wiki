@@ -27,7 +27,7 @@ For structuring time and tasks for our project runtime, we used a [gantt chart](
 * writing the final report
 
 ### Log book
-version 1: app-framework, login, watering plan - released in the beginning of january 2021 [probably here](https://live.pergola.gra.one/)
+version 1: app-framework, login, watering plan - [See our demo here!](https://live.pergola.gra.one/)
 
 
 
@@ -69,4 +69,4 @@ Für den Inhalt unserer App haben wir zuerst unsere Köpfe rauchen lassen, haben
 ### Logbuch
 
 Version 1: App-Gerüst, Login, Gießplan: erscheint Anfang Januar 2021 
-[wahrscheinlich hier](https://live.pergola.gra.one/)
+[Hier geht's zur Demo!](https://live.pergola.gra.one/)
