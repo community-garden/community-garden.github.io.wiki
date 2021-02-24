@@ -24,4 +24,4 @@ So ist unsere App aufgebaut. Sie ist als open-source-Projekt entwickelt und setz
 
 So wollen wir unsere App bereitstellen: Geschützt, sicher und relaxt. Nur so viel Beschallung, wie auch gut für die Gärtner*innen ist.
 
-![](![Pergola](https://user-images.githubusercontent.com/72280627/108992376-8813b980-7699-11eb-84bc-7332e4d3ce48.jpg))
+![](https://user-images.githubusercontent.com/72280627/108992376-8813b980-7699-11eb-84bc-7332e4d3ce48.jpg)
