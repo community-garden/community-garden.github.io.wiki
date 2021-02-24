@@ -22,3 +22,5 @@ Yep, you're right, the app is an open-source project and free for all to take a 
 > A _pergola_ is a shaded passage and gives structure to the space.  
 
 This is how we want our app to be used: save and secure, relaxing, preventing you from the heat of information we all experience nowadays.
+
+![](https://user-images.githubusercontent.com/72280627/108992376-8813b980-7699-11eb-84bc-7332e4d3ce48.jpg)
